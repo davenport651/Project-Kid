@@ -15,7 +15,7 @@ Open ruling this creates: Project Kid's stated thesis has been local-first,
 no cloud. This splits it into two modes that share modules:
 - **Interface mode** (return-for-someone): cloud/API Mind, runs a home bot
   reliably, honest consolidation, no meter leaks.
-- **Research mode** (passion): local Mind, Alison expansion, dreaming/REM,
+- **Research mode** (passion): local Mind, persona-expansion research, dreaming/REM,
   Soul-as-LoRA. Runs on top of interface-mode plumbing when time allows.
 
 ## Why now, in Marcus's own test
@@ -47,7 +47,7 @@ bots and the research.
 
 3. **Soul loading from persona files** (~1 evening; formats already exist).
    Done looks like: swapping the persona file swaps the bot, no code edit.
-   Who it's for: Forge/Chef return, and Alison later.
+   Who it's for: Forge/Chef return, and the research persona later.
 
 4. **Tool execution through OpenCode sessions** (2–4 evenings; fiddliest).
    Done looks like: the bot runs a real tool task end-to-end and reports
@@ -63,7 +63,7 @@ bots and the research.
    Avatar base art done; idle GIF verified; no interface code built yet.
    The frame is just another client of the session manager, alongside
    Matrix and the TUI: build it once and Amy (Clara's PC), Forge, Chef,
-   and eventually Alison all wear it. Avatar states (idle / thinking /
+   and eventually the research persona all wear it. Avatar states (idle / thinking /
    working / done) map onto the OpenPET mood system.
    Done looks like: a window a kid can use unaided and Marcus can use
    for Kid in both modes, with session size visible in the status bar.
@@ -72,7 +72,7 @@ bots and the research.
 Minimum viable Kid-as-interface: roughly **two to three weeks of evenings**
 if it is the active build (chat frame adds ~1 evening for a prototype
 against the session manager, more for avatar polish). Dreaming,
-vector-memory curiosity, emotion engine, and the Alison experiment stay
+vector-memory curiosity, emotion engine, and the persona-expansion experiment stay
 research-mode, months-scale, and do not gate the MVP.
 
 ## Guardrails learned the expensive way
