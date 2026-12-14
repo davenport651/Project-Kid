@@ -54,10 +54,26 @@ bots and the research.
    what it actually did, with the session staying inside its size budget.
    Who it's for: making the interface useful, not just chatty.
 
+5. **Chat frame (GUI)** (Marcus, Dec 14, 2026: both modes need it —
+   chatting with Kid through the scrolling visual log was always
+   difficult; a dedicated interface is required, not optional).
+   Starting spec exists: the Amy chat-window scope doc (Nov 21, 2026,
+   updated Dec 2 for OpenCode v2) — chat left, animated avatar + status
+   bar right, one pinned session, big text/buttons, localhost-first.
+   Avatar base art done; idle GIF verified; no interface code built yet.
+   The frame is just another client of the session manager, alongside
+   Matrix and the TUI: build it once and Amy (Clara's PC), Forge, Chef,
+   and eventually Alison all wear it. Avatar states (idle / thinking /
+   working / done) map onto the OpenPET mood system.
+   Done looks like: a window a kid can use unaided and Marcus can use
+   for Kid in both modes, with session size visible in the status bar.
+   Who it's for: Clara first, every bot after.
+
 Minimum viable Kid-as-interface: roughly **two to three weeks of evenings**
-if it is the active build. Dreaming, vector-memory curiosity, emotion
-engine, and the Alison experiment stay research-mode, months-scale, and
-do not gate the MVP.
+if it is the active build (chat frame adds ~1 evening for a prototype
+against the session manager, more for avatar polish). Dreaming,
+vector-memory curiosity, emotion engine, and the Alison experiment stay
+research-mode, months-scale, and do not gate the MVP.
 
 ## Guardrails learned the expensive way
 
