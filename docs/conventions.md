@@ -22,10 +22,19 @@ neutral placeholders like `persona_name`.
 
 ## Default character
 
-The repo ships with **one default character who rides along** so the
-engine is runnable out of the box. That character is not yet settled —
-Marcus to rule. It will not be any member of his private cast; it should
-be an original, generic persona written for the repo (working suggestion:
-"Kid" herself as a blank-slate default, in keeping with the theme).
+The original point: **the user imports their own favorite SillyTavern
+character card.** Kid is the engine; the Soul is whoever the user brings.
+Persona files are SillyTavern-compatible precisely so importing a card
+is the onboarding step, not authoring one from scratch.
 
-Until the default is settled, examples should say `--persona default`.
+The repo may still ship with **one default character who rides along**
+so the engine is runnable out of the box before any import. That
+character is not yet settled — Marcus to rule. It will not be any member
+of his private cast; it should be an original, generic persona written
+for the repo (working suggestion: "Kid" herself as a blank-slate
+default, in keeping with the theme).
+
+Until the default is settled, new examples should say `--persona default`.
+Pre-existing persona examples in the initial sync (README, filesystem.md,
+body/kid.py) are grandfathered — Marcus ruled Dec 14, 2026 that those are
+okay as they stand.
